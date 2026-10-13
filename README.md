@@ -1,53 +1,51 @@
-# Python To-Do List Application
+# Python To-Do List Application – Version 2.0
 
-## Overview
-
-The Python To-Do List Application is a simple command-line program designed to help users manage their daily activities. It allows users to add new tasks, view their task list, and delete tasks through an interactive menu.
-
-This beginner-friendly project demonstrates fundamental Python programming concepts.
+## Project Overview
+The Python To-Do List Application is a simple command-line task management system. It allows users to add, view, delete, and mark tasks as completed. The application uses JSON file storage to preserve tasks even after the program is closed.
 
 ## Features
-
-- Add new tasks
-- View all available tasks
-- Delete tasks using task numbers
-- Validate task numbers
-- Handle invalid user input
-- Simple menu-driven interface
+- Add new tasks.
+- View all available tasks.
+- Delete tasks using task numbers.
+- Mark tasks as completed.
+- Automatically save tasks in a JSON file.
+- Load previously saved tasks when the application starts.
+- Validate user input and handle invalid entries.
 
 ## Technologies Used
-
-- Python
-- Visual Studio Code
+- Python 3
+- JSON
 - Git
 - GitHub
 
 ## Python Concepts Used
-
-- Lists
-- While Loops
-- For Loops
-- Conditional Statements
-- User Input
-- Exception Handling
+- Lists and dictionaries
+- Functions
+- While and for loops
+- Conditional statements
+- User input
+- Exception handling
+- File handling
+- JSON data storage
 
 ## Project Structure
 
 ```text
-To-do-app/
+TO-DO-APP/
 │
 ├── Todo.py
+├── Todo_backup.py
+├── tasks.json
 ├── README.md
 └── basic.zip
 ```
 
 ## How to Run
 
-**Step 1:** Install Python on your computer.
-
-**Step 2:** Open the project folder in Command Prompt.
-
-**Step 3:** Execute:
+1. Install Python 3.
+2. Download or clone this repository.
+3. Open CMD in the project folder.
+4. Run:
 
 ```bash
 python Todo.py
@@ -56,44 +54,25 @@ python Todo.py
 ## Application Menu
 
 ```text
---- TO-DO LIST ---
-
-1. Add task
-2. View tasks
-3. Delete task
-4. Exit
-
-Choose an option:
+========== TO-DO LIST ==========
+1. Add Task
+2. View Tasks
+3. Delete Task
+4. Mark Task as Completed
+5. Exit
+================================
 ```
 
-## Sample Output
-
-```text
-Choose an option: 1
-Enter your task: Complete Python assignment
-Task added successfully!
-
-Choose an option: 2
-1. Complete Python assignment
-```
-
-## Learning Outcomes
-
-- Understanding Python lists
-- Working with loops and conditions
-- Handling user input
-- Implementing basic task management
-- Using Git and GitHub for version control
+## Data Storage
+Tasks are stored in `tasks.json` using JSON format. The application automatically loads saved tasks when restarted.
 
 ## Future Enhancements
-
-- Mark tasks as completed
-- Save tasks permanently using file handling
-- Add task priorities
-- Develop a graphical user interface
+- Task priorities.
+- Task due dates.
+- Search and filter tasks.
+- Graphical user interface (GUI).
 
 ## Author
-
 **Anjali Dasa**
 
-GitHub: [Anjalidasa344](https://github.com/Anjalidasa344)
+GitHub: https://github.com/Anjalidasa344
